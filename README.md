@@ -1,5 +1,9 @@
 # WA-JEPA
 
+**WA-JEPA: Goal-Aware Predictive Feedback Action Refinement for a World–Action Model**
+
+[Paper (arXiv)](https://arxiv.org/abs/2611.19183) · [HTML](https://arxiv.org/html/2611.19183v1) · [PDF](https://arxiv.org/pdf/2611.19183)
+
 Code for **WA-JEPA**, including short-horizon goal reaching on **PushT, TwoRoom, and OGBench-Cube**, and full-task execution on **Push-T and LIBERO-Goal**.
 
 This release contains the networks, training objectives, deployment policies, data preparation, and evaluation entry points. Long-horizon AP planning code, datasets, checkpoints, and experiment logs are not included.

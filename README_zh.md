@@ -1,5 +1,9 @@
 # WA-JEPA
 
+**WA-JEPA: Goal-Aware Predictive Feedback Action Refinement for a World–Action Model**
+
+[论文（arXiv）](https://arxiv.org/abs/2611.19183) · [HTML 在线阅读](https://arxiv.org/html/2611.19183v1) · [PDF](https://arxiv.org/pdf/2611.19183)
+
 本仓库包含 **PushT、TwoRoom、OGBench-Cube 短期目标到达实验**，以及使用论文中 **VQ-BeT 动作头的 Push-T、LIBERO-Goal 完整任务代码**。完整任务的数据预处理、码本预训练、多卡训练、微调与评测命令见[完整任务指南](docs/fulltask.md)。长期 AP 规划代码、数据、权重与日志未包含。
 
 ## 网络框架
